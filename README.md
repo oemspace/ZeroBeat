@@ -8,7 +8,7 @@ Tagline
 Morse, RTTY, PSK31, FT8/FT4 and APRS in your pocket.
 
 Short description
-ZeroBeat turns the M5Stack CardputerZero into a ham radio digital-modes station. It decodes and sends five modes, with a live waterfall on its small screen. It works through a Digirig radio interface or the built-in microphone and speaker.
+ZeroBeat turns the M5Stack Cardputer Zero into a ham radio digital-modes station. It decodes and sends five modes, with a live waterfall on its small screen. It works through a Digirig radio interface or the built-in microphone and speaker.
 
 Full description
 ZeroBeat gives each mode its own screen, and Tab flips between them: MORSE, RTTY, PSK31, FT8/FT4 and APRS. Every screen can receive and transmit. You see a live waterfall with markers for the tone or tones in use, the decoded text, and a line for what you're sending. Each screen can also go full-screen, as waterfall or as big text.
