@@ -1,0 +1,18 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: ZeroBeat
+Upstream-Contact: ZeroBeat support <support@oemspace.co.uk>
+
+Files: *
+Copyright: the author(s) of ZeroBeat. All rights reserved.
+License: Proprietary
+ For licensing enquiries and support, contact support@oemspace.co.uk.
+ No other licence has been chosen yet; replace this text with the licence you decide on
+ before you distribute the package. Third-party components used at run time keep their
+ own licences: numpy, cffi, PortAudio, pygame (LGPL 2.1) and, if you use FT8/FT4,
+ ft8_lib (MIT), which you install separately.
+
+Files: usr/lib/zerobeat/vendor/sounddevice.py
+Copyright: 2015-2026 Matthias Geier
+License: Expat
+ The bundled sounddevice module is distributed under the MIT (Expat) licence; its full text
+ is in /usr/lib/zerobeat/vendor/LICENSE-sounddevice.txt.
