@@ -19,7 +19,7 @@ ZeroBeat is built to be safe on air. It has a transmit time limit, a watchdog th
 
 Features
 
-• Morse: decoder, keyboard and paddle sending, 12 macros, beacon
+• Morse: encode and decoder 30 WPM keyboard and paddle sending, 12 macros, beacon
 • RTTY: 45.45 baud, 170 Hz shift
 • PSK31 and BPSK63: carrier tracking and auto-find
 • FT8 and FT4: 15-second and 7.5-second slots, queued messages and macros (needs ft8_lib)
